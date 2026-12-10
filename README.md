@@ -9,6 +9,19 @@ via differential expression, pathway enrichment, and protein-network analysis.
 
 > 📄 **[Read the full target write-up → `TARGETS.md`](TARGETS.md)**
 
+### In plain English
+
+To design a cancer drug you first need to know *which* protein to attack. This
+project starts from public gene-activity data for 60 lung-cancer patients, each
+with a tumor sample and a matched healthy sample. For all 21,755 genes it
+compares tumor vs healthy and finds **1,222 genes behaving abnormally**. It then
+groups those genes by biological function (showing cell-division genes switched
+up and blood-vessel/immune genes switched down), maps how the gene products
+interact using the STRING database, and ranks the most promising **candidate
+drug targets** by combining how abnormal, how statistically strong, and how
+central each gene is. The top hits (TOP2A, CDC20, BIRC5, KIF20A) are genes that
+real cancer drugs already target — confirming the method recovers real biology.
+
 ---
 
 ## Headline results
